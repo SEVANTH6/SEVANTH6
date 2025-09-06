@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm SEVANTH6</h1>
+<h1 align="center">Hi 👋, I'm SEVANTH</h1>
 <h3 align="center">A passionate Frontend Developer and Designer</h3>
 
 <p align="center">
@@ -24,22 +24,6 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white" />
 </p>
-
----
-
-## 📌 Featured Projects
-
-<div align="center">
-  <a href="https://github.com/SEVANTH6/CSS-MINI-PROJECTS">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SEVANTH6&repo=CSS-MINI-PROJECTS" />
-  </a>
-  <a href="https://github.com/SEVANTH6/Netflix-clone">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SEVANTH6&repo=Netflix-clone" />
-  </a>
-  <a href="https://github.com/SEVANTH6/HTML-MINI-PROJECTS">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SEVANTH6&repo=HTML-MINI-PROJECTS" />
-  </a>
-</div>
 
 ---
 
