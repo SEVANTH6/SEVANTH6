@@ -1,16 +1,11 @@
 <h1 align="center">Hi 👋, I'm SEVANTH</h1>
-<h3 align="center">A passionate Frontend Developer and Designer</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SEVANTH6&label=Profile%20views&color=0e75b6&style=flat" alt="SEVANTH6" />
-</p>
+<h3 align="center">A passionate Frontend Developer </h3>
 
 ---
 
 ## 🧑‍💻 About Me
 
 - 🌱 I’m always learning and exploring new technologies
-- 🚀 I love building mini-projects with HTML, CSS, and JavaScript
 - 🎬 Movie buff & Netflix enthusiast
 - 📫 How to reach me: mrsevanthag@gmail.com
 
